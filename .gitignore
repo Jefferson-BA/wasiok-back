@@ -1,0 +1,56 @@
+# Configuración local y credenciales
+.env
+.env.*
+!.env.example
+!.env.*.example
+/auth.json
+/storage/*.key
+/storage/*.pem
+
+# Dependencias, cachés y archivos generados
+/vendor/
+/.phpunit.cache/
+/.phpunit.result.cache
+/public/storage
+/storage/pail/
+/storage/inertia-devtools/
+
+# Volcados y respaldos locales de la base de datos
+/backups/
+/database/backups/
+/database/dumps/
+/*.sql
+/*.sql.gz
+/database/*.sql
+/database/*.sql.gz
+
+# Sistema operativo y configuración del editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.phpactor.json
+/Homestead.json
+/Homestead.yaml
+/.fleet/
+/.idea/
+/.nova/
+/.vscode/
+/.zed/
+
+# Configuración local de asistentes
+/.agents
+/.amp
+/.claude
+/.codex
+/.cursor
+/.factory
+/.grok
+/.junie
+/.kiro
+/.pi
+/.mcp.json
+/AGENTS.md
+/CLAUDE.md
+/boost.json
+/opencode.json
+/opencode.jsonc
